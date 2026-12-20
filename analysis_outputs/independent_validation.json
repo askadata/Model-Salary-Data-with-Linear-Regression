@@ -1,0 +1,9 @@
+{
+  "raw_rows": 375,
+  "blank_rows_removed": 2,
+  "model_rows": 373,
+  "independent_least_squares_check": "passed",
+  "independent_HC3_covariance_and_CI_check": "passed",
+  "prediction_and_residual_check": "passed",
+  "cross_validation_metrics_check": "passed"
+}

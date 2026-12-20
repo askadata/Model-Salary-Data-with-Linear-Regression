@@ -1,0 +1,346 @@
+{
+  "raw_rows": 375,
+  "blank_rows_removed": 2,
+  "clean_rows": 373,
+  "repeated_profiles_retained": 49,
+  "salary_min": 350.0,
+  "salary_max": 250000.0,
+  "salary_median": 95000.0,
+  "experience_salary_pearson_r": 0.9303377227618351,
+  "education_counts": {
+    "Bachelor's": 224,
+    "Master's": 98,
+    "PhD": 51
+  },
+  "education_mean_salaries": {
+    "Bachelor's": 74756.02678571429,
+    "Master's": 129795.91836734694,
+    "PhD": 157843.13725490196
+  },
+  "gender_mean_salaries": {
+    "Female": 97011.17318435754,
+    "Male": 103867.78350515464
+  },
+  "initial_model": [
+    {
+      "feature": "const",
+      "coefficient": 32115.57216840292,
+      "std_error": 2485.6036669851437,
+      "p_value": 1.1466701901333664e-31,
+      "ci_lower": 27227.536084759573,
+      "ci_upper": 37003.608252046266
+    },
+    {
+      "feature": "years_experience",
+      "coefficient": 4937.427794873299,
+      "std_error": 197.54841273979054,
+      "p_value": 7.971818839931007e-81,
+      "ci_lower": 4548.941173870765,
+      "ci_upper": 5325.914415875833
+    },
+    {
+      "feature": "is_male",
+      "coefficient": 7484.730446361765,
+      "std_error": 1509.903714903622,
+      "p_value": 1.1015049701514683e-06,
+      "ci_lower": 4515.446187850832,
+      "ci_upper": 10454.014704872698
+    },
+    {
+      "feature": "education_masters",
+      "coefficient": 13447.70469347449,
+      "std_error": 2053.896431313708,
+      "p_value": 2.0078109178285262e-10,
+      "ci_lower": 9408.637644420403,
+      "ci_upper": 17486.771742528577
+    },
+    {
+      "feature": "education_phd",
+      "coefficient": 23267.22484994169,
+      "std_error": 2801.9265924843194,
+      "p_value": 2.0321112978947716e-15,
+      "ci_lower": 17757.127456017522,
+      "ci_upper": 28777.322243865856
+    },
+    {
+      "feature": "is_director",
+      "coefficient": 25385.27338189838,
+      "std_error": 3535.1939450644363,
+      "p_value": 3.968344374907812e-12,
+      "ci_lower": 18433.17727917899,
+      "ci_upper": 32337.369484617768
+    },
+    {
+      "feature": "is_junior",
+      "coefficient": -4492.563435420262,
+      "std_error": 2458.5156683031705,
+      "p_value": 0.06847059563104384,
+      "ci_lower": -9327.32991830229,
+      "ci_upper": 342.203047461765
+    },
+    {
+      "feature": "is_senior",
+      "coefficient": 13065.935136809867,
+      "std_error": 1976.832806199773,
+      "p_value": 1.3826397293864947e-10,
+      "ci_lower": 9178.41669757505,
+      "ci_upper": 16953.45357604468
+    },
+    {
+      "feature": "is_manager",
+      "coefficient": 4434.508136561796,
+      "std_error": 1960.35214012657,
+      "p_value": 0.024283752554799958,
+      "ci_lower": 579.3995668159491,
+      "ci_upper": 8289.616706307643
+    },
+    {
+      "feature": "is_analyst",
+      "coefficient": -176.34088284190446,
+      "std_error": 2103.877592185415,
+      "p_value": 0.9332481960893229,
+      "ci_lower": -4313.697824644506,
+      "ci_upper": 3961.016058960697
+    },
+    {
+      "feature": "is_engineer",
+      "coefficient": 2362.951522353234,
+      "std_error": 3561.9722541787273,
+      "p_value": 0.5075075699220815,
+      "ci_lower": -4641.805164572796,
+      "ci_upper": 9367.708209279263
+    }
+  ],
+  "final_model_HC3": [
+    {
+      "feature": "const",
+      "coefficient": 28760.783767260808,
+      "std_error": 1785.3565455362273,
+      "p_value": 1.7468053211997863e-44,
+      "ci_lower": 25249.907621423343,
+      "ci_upper": 32271.659913098272
+    },
+    {
+      "feature": "years_experience",
+      "coefficient": 5104.438762565096,
+      "std_error": 397.3576729590622,
+      "p_value": 2.025919764766438e-31,
+      "ci_lower": 4323.041019438975,
+      "ci_upper": 5885.836505691217
+    },
+    {
+      "feature": "is_male",
+      "coefficient": 7629.652143806562,
+      "std_error": 1492.298628701225,
+      "p_value": 5.137212256475698e-07,
+      "ci_lower": 4695.069877271399,
+      "ci_upper": 10564.234410341725
+    },
+    {
+      "feature": "education_masters",
+      "coefficient": 14037.31836093664,
+      "std_error": 2260.6933327745223,
+      "p_value": 1.448664081230813e-09,
+      "ci_lower": 9591.699744903839,
+      "ci_upper": 18482.936976969442
+    },
+    {
+      "feature": "education_phd",
+      "coefficient": 23080.848715436467,
+      "std_error": 4053.1456820457506,
+      "p_value": 2.5470008786102107e-08,
+      "ci_lower": 15110.400164822408,
+      "ci_upper": 31051.297266050526
+    },
+    {
+      "feature": "is_director",
+      "coefficient": 24980.843208556395,
+      "std_error": 6607.773703975937,
+      "p_value": 0.00018276205143918098,
+      "ci_lower": 11986.75800334412,
+      "ci_upper": 37974.92841376867
+    },
+    {
+      "feature": "is_senior",
+      "coefficient": 14446.475662727657,
+      "std_error": 3018.576385333617,
+      "p_value": 2.476983365176855e-06,
+      "ci_lower": 8510.491697982376,
+      "ci_upper": 20382.459627472937
+    },
+    {
+      "feature": "is_manager",
+      "coefficient": 4284.659473145879,
+      "std_error": 2116.7663355252203,
+      "p_value": 0.04368232624272112,
+      "ci_lower": 122.07108020659325,
+      "ci_upper": 8447.247866085165
+    }
+  ],
+  "initial_r_squared": 0.9153936491427327,
+  "initial_adjusted_r_squared": 0.913056457130101,
+  "final_r_squared": 0.9144608856149655,
+  "final_adjusted_r_squared": 0.9128204094486772,
+  "removed_features": [
+    "is_junior",
+    "is_analyst",
+    "is_engineer"
+  ],
+  "retained_features": [
+    "const",
+    "years_experience",
+    "is_male",
+    "education_masters",
+    "education_phd",
+    "is_director",
+    "is_senior",
+    "is_manager"
+  ],
+  "training_metrics": {
+    "r_squared": 0.9144608856149655,
+    "rmse": 14089.865561844526,
+    "mae": 9601.640870087005
+  },
+  "cv_metrics": {
+    "r_squared": 0.9088990839488684,
+    "rmse": 14540.717820339234,
+    "mae": 9865.851937117872
+  },
+  "cv_fold_selection": [
+    {
+      "fold": 1,
+      "features": [
+        "const",
+        "years_experience",
+        "is_male",
+        "education_masters",
+        "education_phd",
+        "is_director",
+        "is_senior"
+      ]
+    },
+    {
+      "fold": 2,
+      "features": [
+        "const",
+        "years_experience",
+        "is_male",
+        "education_masters",
+        "education_phd",
+        "is_director",
+        "is_junior",
+        "is_senior",
+        "is_manager"
+      ]
+    },
+    {
+      "fold": 3,
+      "features": [
+        "const",
+        "years_experience",
+        "is_male",
+        "education_masters",
+        "education_phd",
+        "is_director",
+        "is_senior",
+        "is_manager"
+      ]
+    },
+    {
+      "fold": 4,
+      "features": [
+        "const",
+        "years_experience",
+        "is_male",
+        "education_masters",
+        "education_phd",
+        "is_director",
+        "is_senior"
+      ]
+    },
+    {
+      "fold": 5,
+      "features": [
+        "const",
+        "years_experience",
+        "is_male",
+        "education_masters",
+        "education_phd",
+        "is_director",
+        "is_senior",
+        "is_manager"
+      ]
+    }
+  ],
+  "breusch_pagan_p_value": 1.4440891796361778e-13,
+  "example_prediction": 76359.1053866205,
+  "example_residual_for_110000": 33640.894613379496,
+  "sensitivity_excluding_350": [
+    {
+      "feature": "const",
+      "coefficient": 29068.374657949375,
+      "std_error": 1759.0250173462161,
+      "p_value": 3.631045754251666e-46,
+      "ci_lower": 25609.247442755695,
+      "ci_upper": 32527.501873143054
+    },
+    {
+      "feature": "years_experience",
+      "coefficient": 5081.255524896675,
+      "std_error": 396.6747015142216,
+      "p_value": 2.8868972141766044e-31,
+      "ci_lower": 4301.193705391237,
+      "ci_upper": 5861.317344402112
+    },
+    {
+      "feature": "is_male",
+      "coefficient": 7848.837020151839,
+      "std_error": 1478.1075761552388,
+      "p_value": 1.911230602763295e-07,
+      "ci_lower": 4942.13467468076,
+      "ci_upper": 10755.539365622917
+    },
+    {
+      "feature": "education_masters",
+      "coefficient": 13972.685904355469,
+      "std_error": 2255.0884096042123,
+      "p_value": 1.5671385641596136e-09,
+      "ci_lower": 9538.048753999112,
+      "ci_upper": 18407.323054711826
+    },
+    {
+      "feature": "education_phd",
+      "coefficient": 23137.038234214295,
+      "std_error": 4050.214226408031,
+      "p_value": 2.31602122012448e-08,
+      "ci_lower": 15172.281553795172,
+      "ci_upper": 31101.794914633418
+    },
+    {
+      "feature": "is_director",
+      "coefficient": 25052.494219011845,
+      "std_error": 6602.242029169288,
+      "p_value": 0.00017318215743852676,
+      "ci_lower": 12069.168308815315,
+      "ci_upper": 38035.820129208376
+    },
+    {
+      "feature": "is_senior",
+      "coefficient": 14345.603627830986,
+      "std_error": 3015.6112790915063,
+      "p_value": 2.8358490672877433e-06,
+      "ci_lower": 8415.396300997203,
+      "ci_upper": 20275.81095466477
+    },
+    {
+      "feature": "is_manager",
+      "coefficient": 4174.945229567978,
+      "std_error": 2113.295877770452,
+      "p_value": 0.04895945438819318,
+      "ci_lower": 19.143457299276633,
+      "ci_upper": 8330.747001836678
+    }
+  ],
+  "sensitivity_r_squared": 0.9157106867423775,
+  "age_experience_correlation": 0.9791280503527507
+}

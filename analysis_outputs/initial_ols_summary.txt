@@ -1,0 +1,34 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 Salary   R-squared:                       0.915
+Model:                            OLS   Adj. R-squared:                  0.913
+Method:                 Least Squares   F-statistic:                     391.7
+Date:                Mon, 14 Dec 2026   Prob (F-statistic):          2.41e-187
+Time:                        21:28:21   Log-Likelihood:                -4090.6
+No. Observations:                 373   AIC:                             8203.
+Df Residuals:                     362   BIC:                             8246.
+Df Model:                          10                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const              3.212e+04   2485.604     12.921      0.000    2.72e+04     3.7e+04
+years_experience   4937.4278    197.548     24.994      0.000    4548.941    5325.914
+is_male            7484.7304   1509.904      4.957      0.000    4515.446    1.05e+04
+education_masters  1.345e+04   2053.896      6.547      0.000    9408.638    1.75e+04
+education_phd      2.327e+04   2801.927      8.304      0.000    1.78e+04    2.88e+04
+is_director        2.539e+04   3535.194      7.181      0.000    1.84e+04    3.23e+04
+is_junior         -4492.5634   2458.516     -1.827      0.068   -9327.330     342.203
+is_senior          1.307e+04   1976.833      6.610      0.000    9178.417     1.7e+04
+is_manager         4434.5081   1960.352      2.262      0.024     579.400    8289.617
+is_analyst         -176.3409   2103.878     -0.084      0.933   -4313.698    3961.016
+is_engineer        2362.9515   3561.972      0.663      0.508   -4641.805    9367.708
+==============================================================================
+Omnibus:                      130.784   Durbin-Watson:                   1.815
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1091.992
+Skew:                           1.230   Prob(JB):                    7.53e-238
+Kurtosis:                      11.013   Cond. No.                         63.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
